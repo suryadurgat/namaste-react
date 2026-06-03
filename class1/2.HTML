@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="root">
+        <!-- <h2>hello surya how are what about you</h2> -->
+    </div>
+</body>
+<!-- <script>
+    const head = document.createElement("h1");
+    head.innerHTML = "hello surya what are you doing";
+    const src = document.getElementById("root");
+    src.appendChild(head);
+</script> -->
+<script 
+crossorigin 
+src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script 
+crossorigin 
+src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<script>
+    const ted = React.createElement("h2",{},"hii this is very special");
+    const root = ReactDOM.createRoot(document.getElementById("root"));
+    root.render(ted);
+</script>
+</html>
